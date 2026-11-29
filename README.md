@@ -26,6 +26,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -122,6 +123,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0209-minimum-size-subarray-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 ## Sliding Window
 |  |
 | ------- |
