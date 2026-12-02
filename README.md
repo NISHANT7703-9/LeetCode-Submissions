@@ -21,6 +21,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -38,6 +39,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
@@ -156,8 +158,17 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0069-sqrtx) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
