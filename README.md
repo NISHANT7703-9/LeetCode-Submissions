@@ -85,6 +85,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3614-process-string-with-special-operations-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3798-largest-even-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3798-largest-even-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -163,6 +164,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
+| [3884-first-matching-character-from-both-ends](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
 |  |
 | ------- |
