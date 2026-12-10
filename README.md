@@ -17,6 +17,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1185-day-of-the-week](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1185-day-of-the-week) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Array
@@ -87,6 +88,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2315-count-asterisks](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -149,6 +151,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Design
 |  |
 | ------- |
