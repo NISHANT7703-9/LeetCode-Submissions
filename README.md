@@ -21,6 +21,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2256-minimum-average-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
@@ -120,6 +123,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
