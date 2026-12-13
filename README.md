@@ -53,6 +53,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -90,6 +91,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -200,6 +202,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
+| [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 ## Bit Manipulation
 |  |
 | ------- |
