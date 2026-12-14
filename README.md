@@ -91,6 +91,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
