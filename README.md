@@ -34,6 +34,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
+| [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
@@ -89,6 +90,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## String
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
@@ -155,6 +157,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
