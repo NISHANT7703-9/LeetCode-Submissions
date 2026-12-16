@@ -13,6 +13,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0326-power-of-three](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
+| [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1185-day-of-the-week](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1185-day-of-the-week) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -92,6 +93,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## String
 |  |
 | ------- |
+| [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1422-maximum-score-after-splitting-a-string) |
@@ -199,6 +201,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
+| [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
 |  |
