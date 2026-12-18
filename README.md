@@ -19,6 +19,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
@@ -75,6 +76,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [1291-sequential-digits](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1291-sequential-digits) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
+| [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
 ## Binary Search
 |  |
@@ -189,6 +191,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Number Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Euclidean Algorithm
@@ -227,4 +230,12 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
