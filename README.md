@@ -44,6 +44,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1991-find-the-middle-index-in-array) |
@@ -105,6 +106,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1844-replace-all-digits-with-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -208,6 +210,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
 |  |
