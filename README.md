@@ -14,6 +14,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1185-day-of-the-week](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1185-day-of-the-week) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -39,6 +40,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0724-find-pivot-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
+| [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
@@ -241,4 +243,8 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
