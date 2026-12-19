@@ -55,6 +55,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2256-minimum-average-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
+| [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -74,6 +75,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 ## Enumeration
 |  |
 | ------- |
@@ -136,6 +138,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 ## Greedy
 |  |
 | ------- |
