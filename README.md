@@ -67,6 +67,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -107,6 +108,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
@@ -138,6 +140,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
+| [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -244,6 +247,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
