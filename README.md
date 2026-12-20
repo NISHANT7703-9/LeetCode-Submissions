@@ -23,6 +23,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -85,6 +86,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
 | [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
+| [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 ## Binary Search
 |  |
@@ -205,15 +207,18 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [1952-three-divisors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Euclidean Algorithm
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 ## Two Pointers
 |  |
 | ------- |
