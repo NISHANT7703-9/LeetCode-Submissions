@@ -4,14 +4,14 @@ class Solution:
         l2=[]
         for i in s:
             if i=="#":
-                if l1:
+                if len(l1)>0:
                     l1.pop()
         
             else:
                 l1.append(i)
         for i in t:
             if i=="#":
-                if l2:
+                if len(l2)>0:
                     l2.pop()
         
             else:
