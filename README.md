@@ -113,6 +113,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1422-maximum-score-after-splitting-a-string) |
@@ -135,6 +136,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
@@ -235,6 +237,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0075-sort-colors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0455-assign-cookies) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
@@ -275,6 +278,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Stack
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [2104-sum-of-subarray-ranges](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
