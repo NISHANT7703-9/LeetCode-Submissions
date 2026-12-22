@@ -75,6 +75,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
@@ -83,6 +84,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2315-count-asterisks](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3614-process-string-with-special-operations-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3798-largest-even-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3798-largest-even-number) |
@@ -154,6 +157,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 ## Greedy
 |  |
@@ -161,6 +165,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0011-container-with-most-water](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0455-assign-cookies) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
