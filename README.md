@@ -14,6 +14,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1185-day-of-the-week](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1185-day-of-the-week) |
@@ -43,6 +44,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0724-find-pivot-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
+| [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
@@ -72,6 +74,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0455-assign-cookies) |
+| [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -112,6 +115,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0566-reshape-the-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
+| [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 ## String
 |  |
 | ------- |
@@ -282,6 +286,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Geometry
 |  |
 | ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 ## Stack
 |  |
