@@ -38,6 +38,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
@@ -109,6 +110,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0566-reshape-the-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
 ## String
 |  |
@@ -139,6 +141,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0566-reshape-the-matrix) |
 | [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
