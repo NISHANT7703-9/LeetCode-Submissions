@@ -44,6 +44,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0766-toeplitz-matrix) |
+| [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
@@ -87,6 +88,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
+| [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -122,6 +124,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [0844-backspace-string-compare](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
@@ -159,6 +162,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
+| [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
