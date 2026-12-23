@@ -9,6 +9,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0009-palindrome-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
 | [0172-factorial-trailing-zeroes](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0172-factorial-trailing-zeroes) |
 | [0326-power-of-three](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
@@ -269,6 +270,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -297,4 +299,8 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
