@@ -11,6 +11,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0069-sqrtx](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
 | [0172-factorial-trailing-zeroes](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
@@ -312,4 +313,8 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
