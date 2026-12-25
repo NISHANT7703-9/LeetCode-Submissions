@@ -16,6 +16,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
+| [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
@@ -284,6 +285,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0089-gray-code](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0089-gray-code) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -318,4 +320,12 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
