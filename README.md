@@ -72,6 +72,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3614-process-string-with-special-operations-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3614-process-string-with-special-operations-ii) |
+| [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -183,6 +186,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
+| [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
