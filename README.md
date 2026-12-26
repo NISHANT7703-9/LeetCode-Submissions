@@ -68,6 +68,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2567-minimum-score-by-changing-two-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3502-minimum-cost-to-reach-every-position](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
