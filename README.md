@@ -97,6 +97,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
@@ -149,6 +150,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2315-count-asterisks](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3614-process-string-with-special-operations-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3614-process-string-with-special-operations-ii) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
@@ -177,6 +179,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
