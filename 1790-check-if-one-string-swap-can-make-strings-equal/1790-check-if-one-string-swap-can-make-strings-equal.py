@@ -2,20 +2,21 @@ class Solution:
     def areAlmostEqual(self, s1: str, s2: str) -> bool:
 
 
-        d = {}
+
+
+        diff = []
 
         for i in range(len(s1)):
             if s1[i] != s2[i]:
-                d[i] = (s1[i], s2[i])
+                diff.append(i)
 
-        if len(d) == 0:
+        if len(diff) == 0:
             return True
 
-        if len(d) != 2:
-            return False
+        if len(diff) == 2:
+            i = diff[0]
+            j = diff[1]
 
-        keys = list(d.keys())
+            return s1[i] == s2[j] and s1[j] == s2[i]
 
-        return (d[keys[0]][0] == d[keys[1]][1] and
-                d[keys[0]][1] == d[keys[1]][0])
-        
+        return False
