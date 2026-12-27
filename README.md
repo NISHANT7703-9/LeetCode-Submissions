@@ -32,6 +32,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3895-count-digit-appearances](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3895-count-digit-appearances) |
 ## Array
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
+| [3895-count-digit-appearances](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3895-count-digit-appearances) |
 ## Sorting
 |  |
 | ------- |
