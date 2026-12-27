@@ -97,6 +97,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -140,6 +141,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
@@ -176,6 +178,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0560-subarray-sum-equals-k](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
