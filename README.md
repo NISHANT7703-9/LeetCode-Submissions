@@ -104,6 +104,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -159,6 +160,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2315-count-asterisks](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2315-count-asterisks) |
 | [2678-number-of-senior-citizens](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2678-number-of-senior-citizens) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -194,6 +196,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
