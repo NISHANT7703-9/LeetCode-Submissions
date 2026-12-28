@@ -30,6 +30,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [2427-number-of-common-factors](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2427-number-of-common-factors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3895-count-digit-appearances](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3895-count-digit-appearances) |
