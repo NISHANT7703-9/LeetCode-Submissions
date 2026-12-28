@@ -32,6 +32,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3360-stone-removal-game](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3895-count-digit-appearances](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3895-count-digit-appearances) |
 ## Array
@@ -73,6 +74,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3502-minimum-cost-to-reach-every-position) |
+| [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
@@ -109,6 +111,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
 ## Enumeration
 |  |
 | ------- |
@@ -202,6 +205,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3483-unique-3-digit-even-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
