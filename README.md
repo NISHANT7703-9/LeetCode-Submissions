@@ -75,6 +75,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3483-unique-3-digit-even-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
+| [3678-smallest-absent-positive-greater-than-average](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
@@ -206,6 +207,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3663-find-the-least-frequent-digit](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3663-find-the-least-frequent-digit) |
+| [3678-smallest-absent-positive-greater-than-average](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3731-find-missing-elements](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3731-find-missing-elements) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3842-toggle-light-bulbs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3842-toggle-light-bulbs) |
