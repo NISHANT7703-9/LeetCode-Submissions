@@ -156,6 +156,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0848-shifting-letters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0848-shifting-letters) |
 | [1154-day-of-the-year](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1154-day-of-the-year) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1422-maximum-score-after-splitting-a-string) |
+| [1446-consecutive-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1446-consecutive-characters) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
