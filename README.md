@@ -56,6 +56,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1037-valid-boomerang](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1037-valid-boomerang) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -106,6 +107,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0229-majority-element-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0274-h-index) |
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -195,6 +197,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0697-degree-of-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0697-degree-of-an-array) |
 | [0819-most-common-word](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0819-most-common-word) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
