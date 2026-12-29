@@ -58,6 +58,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1352-product-of-the-last-k-numbers](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1534-count-good-triplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1534-count-good-triplets) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
@@ -93,6 +94,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0455-assign-cookies](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0455-assign-cookies) |
 | [1030-matrix-cells-in-distance-order](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1859-sorting-the-sentence](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1859-sorting-the-sentence) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
