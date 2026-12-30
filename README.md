@@ -70,6 +70,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1991-find-the-middle-index-in-array) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
@@ -116,6 +117,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1394-find-lucky-integer-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -170,6 +172,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2264-largest-3-same-digit-number-in-string) |
@@ -210,6 +213,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1995-count-special-quadruplets](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1995-count-special-quadruplets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [3046-split-the-array](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/3046-split-the-array) |
