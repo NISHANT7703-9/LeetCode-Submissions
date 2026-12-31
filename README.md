@@ -376,4 +376,8 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
