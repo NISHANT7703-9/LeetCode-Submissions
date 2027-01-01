@@ -14,6 +14,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | [0319-bulb-switcher](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0556-next-greater-element-iii) |
 | [0672-bulb-switcher-ii](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0672-bulb-switcher-ii) |
@@ -141,6 +142,7 @@ A structured collection of LeetCode problem-solving solutions in Python, coverin
 | ------- |
 | [0069-sqrtx](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0367-valid-perfect-square](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NISHANT7703-9/LeetCode-Submissions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Heap (Priority Queue)
